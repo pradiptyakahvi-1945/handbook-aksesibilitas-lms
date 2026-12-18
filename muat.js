@@ -3,7 +3,7 @@
   var H = window.HANDBOOK, m = document.getElementById("konten");
   window.HB_BAWAAN = JSON.stringify({ menu: H.menu, halaman: H.halaman });
   function muat(src) { return new Promise(function (ok) { var s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = ok; document.body.appendChild(s); }); }
-  function mulai() { muat("js/app.js").then(function () { return muat("js/cari.js"); }); }
+  function mulai() { muat("./app.js").then(function () { return muat("./cari.js"); }); }
   function migrasi() {
     var baw = JSON.parse(window.HB_BAWAAN);
     H.menu.forEach(function (b) {
