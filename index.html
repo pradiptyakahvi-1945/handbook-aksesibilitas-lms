@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buku Panduan Aksesibilitas Konten LMS</title>
+  <meta name="description" content="Buku panduan aksesibilitas konten pembelajaran daring (LMS) untuk perguruan tinggi di Indonesia, disusun berdasarkan WCAG 2.2 dan regulasi Indonesia.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="lewati" href="#konten">Lompat ke konten utama</a>
+
+  <header class="kepala">
+    <button class="tombol-menu" id="tombolMenu" aria-expanded="false" aria-controls="samping"><span aria-hidden="true">&#9776;</span> Bilah sisi</button>
+    <span class="judul-bar">Handbook Aksesibilitas Konten LMS</span>
+    <button class="tombol-admin" id="tombolMasuk" type="button" hidden>Masuk admin</button>
+  </header>
+
+  <div id="bilahAdmin" class="bilah-admin" role="region" aria-label="Alat admin" hidden></div>
+
+  <div class="tata-letak">
+    <aside class="samping" id="samping">
+      <div class="sb-kepala">
+        <button type="button" class="tombol-sb" id="tombolSb" aria-expanded="true" aria-controls="sbIsi" aria-label="Sembunyikan bilah sisi"><svg class="ikon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg></button>
+        <div id="sbIsi">
+        <div class="sb-merek"><img id="logoMerek" class="logo" alt="" hidden><svg class="ikon" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 6C10 4.5 6.5 4 3 4v14c3.5 0 7 .5 9 2 2-1.5 5.5-2 9-2V4c-3.5 0-7 .5-9 2zM12 6v14"/></svg><a href="#/beranda" class="sb-judul">Handbook</a></div>
+        <p class="sb-sub">Panduan Konten Aksesibel untuk LMS Perguruan Tinggi</p>
+        <div class="sb-mode" role="group" aria-label="Pilih mode">
+          <button type="button" class="mode" id="modeHB" aria-pressed="true">Handbook LMS</button>
+          <button type="button" class="mode" id="modeCK" aria-pressed="false"><svg class="ikon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 8l1.5 1.5L11 7M7 15l1.5 1.5L11 14M14 8h4M14 15h4"/></svg> Checklist LMS</button>
+        </div>
+        <form class="cari" id="formCari" role="search"><label class="sr-saja" for="kotakCari">Cari</label><input id="kotakCari" type="search" autocomplete="off" placeholder="Cari di handbook..."><button type="submit">Cari</button></form>
+        <ul class="hasil-cari" id="hasilCari" hidden></ul>
+        </div>
+      </div>
+      <nav id="navCeklis" class="nav-ceklis" aria-label="Kelompok checklist"></nav>
+      <nav id="navUtama" aria-label="Daftar bab panduan"></nav>
+    </aside>
+    <main id="konten" tabindex="-1" class="isi"></main>
+  </div>
+
+  <footer class="kaki">
+    <p>Panduan ini disusun untuk keperluan penelitian tesis (Magister Informatika, Universitas Brawijaya). Seluruh teks ditulis dan disesuaikan dengan standar WCAG serta regulasi di Indonesia. Hasil checklist adalah pemeriksaan mandiri, bukan sertifikasi kepatuhan WCAG.</p>
+  </footer>
+
+  <div id="pengumuman" class="sr-saja" role="status" aria-live="polite"></div>
+
+  <script src="js/menu.js"></script>
+  <script src="js/konten-beranda.js"></script>
+  <script src="js/pembantu.js"></script>
+  <script src="js/konten-warna.js"></script>
+  <script src="js/konten-teks-1.js"></script>
+  <script src="js/konten-teks-2.js"></script>
+  <script src="js/konten-isi.js"></script>
+  <script src="js/konten-sisa.js"></script>
+  <script src="js/konten-ceklis.js"></script>
+  <script src="js/ceklis.js"></script>
+  <script src="js/v9.js"></script>
+  <script src="js/v91.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/editor.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/muat.js"></script>
+</body>
+</html>
